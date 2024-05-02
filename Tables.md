@@ -40,7 +40,9 @@ This screen displays the lists stock takes created on the database, after select
 
 # Products
 
+![](images/screenshots/tables/products.png)
+
 This screen will list all available products on the database, user will be able to create new product records and view records manually added.
 
-![](images/screenshots/tables/products.png)
+
 
