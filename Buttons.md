@@ -4,7 +4,7 @@
 
 
 
-**Table Functions**
+**Table Button Functions**
 
 
 ![](images/buttons/delete_all.png)
