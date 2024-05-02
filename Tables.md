@@ -27,6 +27,16 @@ This screen displays the lists of operators which are registered to log onto the
 ![](images/screenshots/tables/stock_take.png)
 
 This screen displays the lists stock takes created on the database, after selection of a record the user can
-* 	View Stock Take Entries
+
+* 	View and Edit Stock Take Entries
+![](images/screenshots/tables/stock_take_entries.png)
+
 * 	View Stock Take Valuations
- 
+![](images/screenshots/tables/valuations.png) 
+
+
+# Products
+
+This screen will list all available products on the database, user will be able to create new product records and view records manually added.
+![](images/screenshots/tables/products.png)
+
