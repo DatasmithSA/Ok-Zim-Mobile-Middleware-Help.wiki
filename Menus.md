@@ -24,6 +24,8 @@ The “Manage” menu list option consists of options which will redirect the us
 *	Stock Takes
 *	Stock Valuations
 
+
+
 **Device Config**
 
 ![](images/menus/device_config.png)
@@ -38,9 +40,9 @@ This menu list consists of configuration options.
 ![](images/menus/Logs.png)
 
 This menu list contains a list of reports available 
-*     Device Actions
-*     Device Errors
-*     Server Errors
-*     Cancellation Requests
+*	Device Actions
+*	Device Errors
+*	Server Errors
+*	Cancellation Requests
 
 
