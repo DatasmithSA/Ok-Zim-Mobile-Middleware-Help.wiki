@@ -1,4 +1,4 @@
-![](images/logo/ok.png)
+![](images/logo/ok-2.png)
 
 This wiki provides help documentation for the OK Zimbabwe Website
 
