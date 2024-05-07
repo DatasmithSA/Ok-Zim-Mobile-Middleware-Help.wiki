@@ -1,4 +1,4 @@
-### Users
+# Users
 
 ![](images/logo/ok-2.png)
 
@@ -6,7 +6,7 @@ This screen displays the lists of users registered to the website
 
 ![](images/screenshots/tables/users.png)
 
-Create 
+## Create 
 
 Click button to display the create dialog.
 
