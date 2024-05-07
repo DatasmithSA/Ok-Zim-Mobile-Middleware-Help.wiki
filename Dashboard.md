@@ -8,7 +8,7 @@
 
 This is the main page after a successful log in, it consists of multiple menu links as well as tiles which display the name of a related report as well as its total amount of records.
 
-Menus:
+**Menus:**
 
 *  User           : A list of menu items which offer user specific functions.
 *  Manage         : A list which will show a list of reports you can view, edit, delete, and other functionality.
@@ -16,18 +16,18 @@ Menus:
 *  Logs           : A list which will show a list of reports related to logs.
 
 
-Tiles:
+**Tiles:**
 
-* 	Users           : The current users which can log into the website
-* 	User Actions    : The list of actions performed on the website by an authorized user.
-* 	Operators       : The list of operators who can log into a device 
-* 	Devices         : The list of devices which have the Ok-Mobile-App installed.
-* 	Device Error    : The list of errors that came from the mobile application.
-* 	Server Error    : The list of errors that came from the server.
-* 	Device Actions  : The list of actions performed on the device.
-* 	Stock Takes     : The list of stock takes performed and ready to be completed on the device.
+*  Users           : The current users which can log into the website
+*  User Actions    : The list of actions performed on the website by an authorized user.
+*  Operators       : The list of operators who can log into a device 
+*  Devices         : The list of devices which have the Ok-Mobile-App installed.
+*  Device Error    : The list of errors that came from the mobile application.
+*  Server Error    : The list of errors that came from the server.
+*  Device Actions  : The list of actions performed on the device.
+*  Stock Takes     : The list of stock takes performed and ready to be completed on the device.
 
-Header Links: 
+**Header Links:** 
 
-*       Home  : Link to redirect user to dashboard
-*       About : Link to open the about page
+*  Home  : Link to redirect user to dashboard
+*  About : Link to open the about page
