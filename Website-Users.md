@@ -55,7 +55,7 @@ This dialog will display the required fields for a website user.
 
 Click button to display the edit dialog.
 
-![](images/buttons/edit_button.png)
+![](images/buttons/edit.png)
 
 This dialog will display the required fields for a website user.
 
