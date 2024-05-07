@@ -28,7 +28,7 @@ These are the buttons which appear after you select a record (device action).
 
 This button will prompt the delete device action dialog:
 
-![](images/screenshots/dialogs/delete_devaction_dialog.png.png)
+![](images/screenshots/dialogs/delete_devaction_dialog.png)
 
 The dialog will display the identifier of the device action you are deleting.
 
