@@ -7,10 +7,10 @@ Login Button :
 ![](images/screenshots/dialogs/login.png)
 
 
-* Options
-    **OK button:** After entering your registered credentials, click this button to validate
-    **Cancel button:** This button is used to close the log in dialog
-    **Reset Password:** This button will open the reset password dialog.
+Options
+*     **OK button:** After entering your registered credentials, click this button to validate
+*     **Cancel button:** This button is used to close the log in dialog
+*     **Reset Password:** This button will open the reset password dialog.
 
 ![](images/screenshots/dialogs/reset_password.png)
                          
