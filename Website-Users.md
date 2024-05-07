@@ -65,7 +65,7 @@ These are the buttons which appear after you select a record (user).
 
 On click of this button the new password dialog will be displayed.
 
-![](images/buttons/reset_password_dialog.png)
+![](images/screenshots/dialogs/reset_password_dialog.png)
 
 This dialog will enable user to change the selected user's password.
 
