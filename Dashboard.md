@@ -27,4 +27,4 @@ Tiles:
 * 	Device Actions  : The list of actions performed on the device.
 * 	Stock Takes     : The list of stock takes performed and ready to be completed on the device.
 
-On click of each tile the user will be redirected to the related page, 
+
