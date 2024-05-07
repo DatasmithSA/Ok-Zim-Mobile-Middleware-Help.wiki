@@ -9,6 +9,8 @@
 This is the main page after a successful log in, it consists of multiple menu links as well as tiles which display the name of a related report as well as its total amount of records.
 
 
+
+
 ![](images/menus/menus.png)
 
 **Menus:**
@@ -31,6 +33,8 @@ This is the main page after a successful log in, it consists of multiple menu li
 *  Server Error    : The list of errors that came from the server.
 *  Device Actions  : The list of actions performed on the device.
 *  Stock Takes     : The list of stock takes performed and ready to be completed on the device.
+
+
 
 
 ![](images/menus/all.png)
