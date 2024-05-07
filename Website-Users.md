@@ -59,6 +59,16 @@ These are the buttons which appear after you select a record (user).
 
 ![](images/buttons/user_record_buttons.png)
 
+# PWD
+
+![](images/buttons/reset_password_dialog.png)
+
+This dialog will enable user to change the selected user's password.
+
+**Fields**
+* User name : This field cannot be edited.
+* New Password
+* Confirm New Password : This field must match the new password field.
 
 # Edit
 
@@ -84,6 +94,18 @@ This dialog will display the current details for a registered website user.
 **Buttons**
 * Ok Button     : Update user details.
 * Cancel Button : Close button.
+
+# Delete
+
+This button will prompt the delete user dialog:
+
+![](images/screenshots/dialogs/delete_user_dialog.png)
+
+The dialog will display the username of the user you are deleteing.
+
+**Buttons**
+* Ok Button : Will delete the selected record.
+* Cancel Button : Will close the user dialog button.
 
 
 
