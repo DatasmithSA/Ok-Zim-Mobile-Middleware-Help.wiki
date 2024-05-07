@@ -29,5 +29,5 @@ Tiles:
 
 Header Links: 
 
-*       Home            : Link to redirect user to dashboard
-*       About           : Link to open the about page
+*       Home  : Link to redirect user to dashboard
+*       About : Link to open the about page
