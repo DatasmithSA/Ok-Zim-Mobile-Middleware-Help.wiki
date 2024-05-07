@@ -27,4 +27,7 @@ Tiles:
 * 	Device Actions  : The list of actions performed on the device.
 * 	Stock Takes     : The list of stock takes performed and ready to be completed on the device.
 
+Header Links: 
 
+*       Home            : Link to redirect user to dashboard
+*       About           : Link to open the about page
