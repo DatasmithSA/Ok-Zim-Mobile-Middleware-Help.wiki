@@ -51,13 +51,20 @@ This dialog will display the required fields for a website user.
 **Information**
 * The user's password will be system generated and sent to the user at the specified email address.
 
-## Edit
 
-Click button to display the edit dialog.
+
+## Record buttons:
+
+These are the buttons which appear after you select a record (user).
+
+![](images/buttons/user_record_buttons.png)
+
+
+# Edit
 
 ![](images/buttons/edit.png)
 
-This dialog will display the required fields for a website user.
+This dialog will display the current details for a registered website user.
 
 ![](images/screenshots/dialogs/user_edit.png)
 
