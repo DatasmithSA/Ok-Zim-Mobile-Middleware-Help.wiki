@@ -1,6 +1,6 @@
 **OK Zimbabwe Mobile Application**
 
-![](images/logo/ok.png)
+![](images/logo/ok-2.png)
 
 **Dashboard**
 
@@ -15,3 +15,5 @@ This is the page to be displayed after a successful log in, this page consists o
 * 	Server Error: The list of errors that came from the server.
 * 	Device Actions: The list of actions performed on the device.
 * 	Stock Takes: The list of stock takes performed and ready to be completed on the device.
+
+On click of each tile the user will be redirected to the related page, 
