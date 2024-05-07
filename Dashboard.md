@@ -10,10 +10,10 @@ This is the main page after a successful log in, it consists of multiple menu li
 
 Menus:
 
-*       User             : A list of menu items which offer user specific functions.
-*       Manage           : A list which will show a list of reports you can view, edit, delete, and other functionality.
-*       Configuration    : A list of settings files.
-*       Logs             : A list which will show a list of reports related to logs.
+*  User           : A list of menu items which offer user specific functions.
+*  Manage         : A list which will show a list of reports you can view, edit, delete, and other functionality.
+*  Configuration  : A list of settings files.
+*  Logs           : A list which will show a list of reports related to logs.
 
 
 Tiles:
