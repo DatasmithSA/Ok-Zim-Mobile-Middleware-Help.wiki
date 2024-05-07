@@ -2,9 +2,24 @@
 
 ![](images/logo/ok-2.png)
 
+## List (Data)
+
 This screen displays the lists of users registered to the website
 
 ![](images/screenshots/tables/users.png)
+
+**Displayed Details**
+* User name
+* Email Address
+* Enabled (check box)
+* Name
+* Surname
+* Mobile
+* Emails      : Checked if email notifications enabled.
+* Info Email  : Checked if info based email notifications are enabled.
+* Error Email : Checked if error based email notifications are enabled.
+* Date Created
+
 
 ## Create 
 
@@ -35,6 +50,34 @@ This dialog will display the required fields for a website user.
 
 **Information**
 * The user's password will be system generated and sent to the user at the specified email address.
+
+## Edit
+
+Click button to display the edit dialog.
+
+![](images/buttons/edit_button.png)
+
+This dialog will display the required fields for a website user.
+
+![](images/screenshots/dialogs/user_edit.png)
+
+**User Details**
+* Username      : Login name for user.
+* Email address : Alternative login and reset password email.
+* Name          : First name of user being registered.
+* Surname       : Surname of user being registered.
+* Mobile number : Mobile number of user being registered.
+
+**User Settings**
+* Enabled                    : Is user able to log onto the site.
+* Enable Email Notifications : Is user able to receive email notifications.
+* Enable Info Email          : Is user able to get information based emails.
+* Enable Info Email          : Is user able to get error based emails.
+
+**Buttons**
+* Ok Button     : Update user details.
+* Cancel Button : Close button.
+
 
 
 
