@@ -10,10 +10,9 @@ This is the main page after a successful log in, it consists of multiple menu li
 
 
 
+**Menus:**
 
 ![](images/menus/menus.png)
-
-**Menus:**
 
 *  User           : A list of menu items which offer user specific functions.
 *  Manage         : A list which will show a list of reports you can view, edit, delete, and other functionality.
@@ -21,9 +20,9 @@ This is the main page after a successful log in, it consists of multiple menu li
 *  Logs           : A list which will show a list of reports related to logs.
 
 
-![](images/screenshots/tiles.png)
-
 **Tiles:**
+
+![](images/screenshots/tiles.png)
 
 *  Users           : The current users which can log into the website
 *  User Actions    : The list of actions performed on the website by an authorized user.
@@ -35,11 +34,9 @@ This is the main page after a successful log in, it consists of multiple menu li
 *  Stock Takes     : The list of stock takes performed and ready to be completed on the device.
 
 
-
+**Header Links:** 
 
 ![](images/menus/all.png)
-
-**Header Links:** 
 
 *  Home  : Link to redirect user to dashboard
 *  About : Link to open the about page
