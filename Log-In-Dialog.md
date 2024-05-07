@@ -8,6 +8,7 @@ Login Button :
 
 
 Options
+
      **OK button:** After entering your registered credentials, click this button to validate
      **Cancel button:** This button is used to close the log in dialog
      **Reset Password:** This button will open the reset password dialog.
