@@ -1,0 +1,42 @@
+### Users
+
+![](images/logo/ok-2.png)
+
+This screen displays the lists of users registered to the website
+
+![](images/screenshots/tables/users.png)
+
+Create 
+
+Click button to display the create dialog.
+
+![](images/buttons/create_button.png)
+
+This dialog will display the required fields for a website user.
+
+![](images/screenshots/dialogs/user_create.png)
+
+**User Details**
+* Username      : Login name for user.
+* Email address : Alternative login and reset password email.
+* Name          : First name of user being registered.
+* Surname       : Surname of user being registered.
+* Mobile number : Mobile number of user being registered.
+
+**User Settings**
+* Enabled                    : Is user able to log onto the site.
+* Enable Email Notifications : Is user able to receive email notifications.
+* Enable Info Email          : Is user able to get information based emails.
+* Enable Info Email          : Is user able to get error based emails.
+
+**Buttons**
+* Ok Button     : Save new user details.
+* Cancel Button : Close button.
+
+**Information**
+* The user's password will be system generated and sent to the user at the specified email address.
+
+
+
+
+
