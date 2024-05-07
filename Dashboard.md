@@ -6,7 +6,18 @@
 
 ![](images/screenshots/main/dashboard.png)
 
-This is the page to be displayed after a successful log in, this page consists of the following tiles:
+This is the main page after a successful log in, it consists of multiple menu links as well as tiles which display the name of a related report as well as its total amount of records.
+
+Menus:
+
+*       User             : A list of menu items which offer user specific functions.
+*       Manage           : A list which will show a list of reports you can view, edit, delete, and other functionality.
+*       Configuration    : A list of settings files.
+*       Logs             : A list which will show a list of reports related to logs.
+
+
+Tiles:
+
 * 	Users: The current users which can log into the website
 * 	User Actions: The list of actions performed on the website by an authorized user.
 * 	Operators: The list of operators who can log into a device 
