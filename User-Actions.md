@@ -18,7 +18,7 @@ This screen displays the lists of user actions
 
 ## Record buttons:
 
-These are the buttons which appear after you select a record (operator).
+These are the buttons which appear after you select a record (user action).
 
 ![](images/buttons/ua_record_buttons.png)
 
