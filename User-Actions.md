@@ -16,6 +16,11 @@ This screen displays the lists of user actions
 * New : The new value , post the change.
 * Date : The date the action was performed.
 
+## Record buttons:
+
+These are the buttons which appear after you select a record (operator).
+
+![](images/buttons/ua_record_buttons.png)
 
 # Appr
 
