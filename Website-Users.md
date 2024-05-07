@@ -6,7 +6,7 @@
 
 This screen displays the lists of users registered to the website
 
-![](images/screenshots/tables/users.png)
+![](images/screenshots/tables/usersk.png)
 
 **Displayed Details**
 * User name
@@ -25,7 +25,7 @@ This screen displays the lists of users registered to the website
 
 Click button to display the create dialog.
 
-![](images/buttons/create_button.png)
+![](images/buttons/create_buttonk.png)
 
 This dialog will display the required fields for a website user.
 
