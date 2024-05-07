@@ -30,6 +30,8 @@ On click of this button the user action will be saved, as well as the details fo
 
 # Delete
 
+![](images/buttons/delete_button.png)
+
 This button will prompt the delete operator dialog:
 
 ![](images/screenshots/dialogs/delete_useraction_dialog.png)
