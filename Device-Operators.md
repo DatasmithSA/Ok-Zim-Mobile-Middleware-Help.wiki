@@ -61,7 +61,7 @@ This dialog will display the required fields for a device operator.
 
 These are the buttons which appear after you select a record (operator).
 
-![](images/buttons/operators_record_buttons.png)
+![](images/buttons/operator_record_buttons.png)
 
 # PWD
 
