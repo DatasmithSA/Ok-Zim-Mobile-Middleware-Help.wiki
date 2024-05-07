@@ -57,7 +57,7 @@ This dialog will display the required fields for a website user.
 
 These are the buttons which appear after you select a record (user).
 
-![](images/buttons/user_record_buttons.png)
+![](images/buttons/users_record_buttons.png)
 
 # PWD
 
