@@ -7,3 +7,10 @@
 * [Dashboard](Dashboard)
 * Data
   - [Users](Website-Users)  
+  - [Operators](Device-Operators) 
+  - [User Actions](User-Actions)
+  - [Device Actions](Device-Actions)  
+  - [Devices](Devices)  
+  - [Device Errors](Device-Errors)
+  - [Server Errors](Server-Errors) 
+  - [Stock Takes](Stock-Takes)
