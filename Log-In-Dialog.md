@@ -15,4 +15,5 @@ Options
 
 ![](images/screenshots/dialogs/reset_password.png)
                          
-   * An email will be sent to the registered users email address, which will contain the password for the user
+     OK button: An email will be sent to the registered users email address, which will contain the password for the user
+     Cancel button:   This button is used to close the log in dialog
