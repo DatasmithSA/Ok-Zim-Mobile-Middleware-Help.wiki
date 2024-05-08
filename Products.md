@@ -21,7 +21,7 @@ Click button to display the create dialog.
 
 This dialog will display the required fields for a new product.
 
-![](images/screenshots/dialogs/create_product_dialog.png)
+![](images/screenshots/dialogs/create_products_dialog.png)
 
 **Details**
 * Barcode
@@ -38,7 +38,7 @@ This dialog will display the required fields for a new product.
 
 This dialog will display the current details for a registered product.
 
-![](images/screenshots/dialogs/edit_product_dialog.png)
+![](images/screenshots/dialogs/edit_products_dialog.png)
 
 **Details**
 * Barcode
