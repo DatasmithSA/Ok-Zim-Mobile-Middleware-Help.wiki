@@ -53,7 +53,7 @@ This dialog will display the current details for a registered product.
 
 This button will prompt the delete product:
 
-![](images/screenshots/dialogs/delete_product_dialog.png)
+![](images/screenshots/dialogs/delete_products_dialog.png)
 
 The dialog will display the barcode of the product you are deleting.
 
