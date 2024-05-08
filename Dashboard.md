@@ -37,7 +37,7 @@ A list of menu items which offer user specific functions.
 * A list of settings files.
   - [Device Config](Device-Config)
 
-![](images/screenshots/dialogs/Device_config.png)
+![](images/screenshots/dialogs/device_config.png)
 
 ###  Logs 
 * A list which will show a list of reports related to logs.
