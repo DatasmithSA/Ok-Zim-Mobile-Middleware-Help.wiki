@@ -45,6 +45,8 @@ This dialog will display the details for the selected server error.
 
 # Delete
 
+![](images/buttons/delete_button.png)
+
 This button will prompt the delete device dialog:
 
 ![](images/screenshots/dialogs/delete_serror_dialog.png)
