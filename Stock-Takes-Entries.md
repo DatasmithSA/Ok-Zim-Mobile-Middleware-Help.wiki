@@ -78,7 +78,7 @@ This dialog will display the current details for a stock take entry.
 
 This button will prompt the delete device dialog:
 
-![](images/screenshots/dialogs/delete_stocktake_dialog.png)
+![](images/screenshots/dialogs/delete_ste_dialog.png)
 
 The dialog will display the identifier of the device you are deleting.
 
