@@ -33,8 +33,20 @@ A list of menu items which offer user specific functions.
   - [Stock Takes](Stock-Takes)
   - [Stock Valuations](Stock-Valuations)
 
-*  Configuration  : A list of settings files.
-*  Logs           : A list which will show a list of reports related to logs.
+###  Configuration
+* A list of settings files.
+  - [Device Config](Device-Config)
+
+![](images/screenshots/dialogs/Device_config.png)
+
+###  Logs 
+* A list which will show a list of reports related to logs.
+
+  - [User Actions](User-Actions)
+  - [Device Actions](Device-Actions)  
+  - [Device Errors](Device-Errors)
+  - [Server Errors](Server-Errors) 
+  - [Cancellation Requests](Cancellation-Requests)
 
 
 # Tiles
