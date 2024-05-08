@@ -14,7 +14,7 @@ This is the main page after a successful log in, it consists of multiple menu li
 
 ![](images/menus/menus.png)
 
-## User
+### User
 
 A list of menu items which offer user specific functions.
 * Change Password : Will open a change password dialog
@@ -23,7 +23,8 @@ A list of menu items which offer user specific functions.
 
 * Log Off
 
-## Manage         
+### Manage         
+
 * A list which will show a list of reports you can view, edit, delete, and other functionality.
   - [Users](Website-Users)  
   - [Devices](Devices)  
