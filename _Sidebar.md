@@ -14,3 +14,4 @@
   - [Device Errors](Device-Errors)
   - [Server Errors](Server-Errors) 
   - [Stock Takes](Stock-Takes)
+  - [Products](Products)
