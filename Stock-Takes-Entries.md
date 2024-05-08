@@ -2,7 +2,7 @@
 
 ## List (Data)
 
-This screen displays the lists of stock takes on the system.
+This screen displays the lists of stock takes on the system. the header will contain the name of the stock take in question
 
 ![](images/screenshots/tables/stock_take_entries.png)
 
