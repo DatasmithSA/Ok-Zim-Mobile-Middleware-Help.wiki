@@ -29,8 +29,8 @@ These are the buttons which appear after you select a record (operator).
 
 ![](images/buttons/device_record_buttons.png)
 
-* Errors Button : This button will redirect the user to the [Device Errors](Device-Errors) page, which will show all related records for selected device
-* Actions Button: This button will redirect the user to the [Device Actions](Device-Actions) page, which will show all related records for selected device
+* Errors Button : This button will redirect the user to the [Device Errors](Device-Errors)  page, which will show all related records for selected device
+* Actions Button: This button will redirect the user to the [Device Actions](Device-Actions)  page, which will show all related records for selected device
 
 # Edit
 
