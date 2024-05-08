@@ -2,7 +2,7 @@
 
 ![](images/logo/ok-2.png)
 
-**Dashboard**
+# Dashboard
 
 ![](images/screenshots/main/dashboard.png)
 
@@ -10,17 +10,33 @@ This is the main page after a successful log in, it consists of multiple menu li
 
 
 
-**Menus:**
+# Menus
 
 ![](images/menus/menus.png)
 
-*  User           : A list of menu items which offer user specific functions.
-*  Manage         : A list which will show a list of reports you can view, edit, delete, and other functionality.
+## User
+
+A list of menu items which offer user specific functions.
+* Change Password : Will open a change password dialog
+
+![](images/screenshots/dialogs/change_password.png)
+
+* Log Off
+
+## Manage         
+* A list which will show a list of reports you can view, edit, delete, and other functionality.
+  - [Users](Website-Users)  
+  - [Devices](Devices)  
+  - [Operators](Device-Operators) 
+  - [Products](Products)
+  - [Stock Takes](Stock-Takes)
+  - [Stock Valuations](Stock-Valuations)
+
 *  Configuration  : A list of settings files.
 *  Logs           : A list which will show a list of reports related to logs.
 
 
-**Tiles:**
+# Tiles
 
 ![](images/screenshots/tiles.png)
 
@@ -34,7 +50,7 @@ This is the main page after a successful log in, it consists of multiple menu li
 *  Stock Takes     : The list of stock takes performed and ready to be completed on the device.
 
 
-**Header Links:** 
+# Header Links 
 
 ![](images/menus/all.png)
 
