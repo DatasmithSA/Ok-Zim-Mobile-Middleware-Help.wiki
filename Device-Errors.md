@@ -17,13 +17,13 @@ This screen displays the lists of device errors
 * Android : The android version running on the device
 * Date : The date the action was performed.
 
-# Edit
+# View
 
-![](images/buttons/edit.png)
+![](images/buttons/view.png)
 
-This dialog will display the current details for a registered device operator.
+This dialog will display the details for the selected device error.
 
-![](images/screenshots/dialogs/device_edit.png)
+![](images/screenshots/dialogs/device_error_view.png)
 
 **Device Error Details**
 * Date Created
