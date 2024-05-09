@@ -28,6 +28,8 @@ This dialog will display the required fields for a new product.
 * EAN (Item number)
 * Item Description
 
+THE BARCODE MUST MATCH THE ONE ON TEH WMS OR THE ITEM WILL NOT BE VALID, CONTACT ADMINISTRATOR FOR FURTHER INFORMATION
+
 **Buttons**
 * Ok Button     : Save new product details.
 * Cancel Button : Close button.
