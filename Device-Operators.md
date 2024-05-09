@@ -32,7 +32,7 @@ This dialog will display the required fields for a device operator.
 ![](images/screenshots/dialogs/operator_create.png)
 
 
-__**The operator identifier has to have a matching operator in the WMS with the exact same operator id**
+`**The operator identifier has to have a matching operator in the WMS with the exact same operator id**`
 
 **Operator Details**
 * Identifier : login user name
