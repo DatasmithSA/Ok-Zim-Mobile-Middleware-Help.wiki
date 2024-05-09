@@ -3,7 +3,6 @@
 ## List (Data)
 
 This screen displays the lists of operators registered for use of the device
-**The operator identifier has to have a matching operator in the WMS with the exact same operator id**
 
 ![](images/screenshots/tables/operators.png)
 
@@ -31,6 +30,9 @@ Click button to display the create dialog.
 This dialog will display the required fields for a device operator.
 
 ![](images/screenshots/dialogs/operator_create.png)
+
+
+__**The operator identifier has to have a matching operator in the WMS with the exact same operator id**
 
 **Operator Details**
 * Identifier : login user name
