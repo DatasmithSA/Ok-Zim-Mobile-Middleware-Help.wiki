@@ -5,4 +5,4 @@ This page will consist of the following options:
 * Login Button, this button will prompt the log in dialog.
 * Link to the about page.
 
-![](images/screenshots/main/main.png)
+![](images/screenshots/landing.png)
