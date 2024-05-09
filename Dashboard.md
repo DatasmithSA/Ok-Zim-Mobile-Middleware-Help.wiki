@@ -4,7 +4,7 @@
 
 # Dashboard
 
-![](images/screenshots/main/dashboard.png)
+![](images/screenshots/dashboard_tiles.png)
 
 This is the main page after a successful log in, it consists of multiple menu links as well as tiles which display the name of a related report as well as its total amount of records.
 
