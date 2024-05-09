@@ -4,7 +4,7 @@ Login Button :
 
 * This button will prompt the log in dialog, only registered users will be able to log into the system
 
-![](images/screenshots/dialogs/login.png)
+![](images/screenshots/dialogs/site_login.png)
 
 
 Options
