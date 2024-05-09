@@ -39,6 +39,10 @@ A list of menu items which offer user specific functions.
 
 ![](images/screenshots/dialogs/device_config.png)
 
+These settings will be migrated to the devices on valid log in.
+* Ensure the "Web Service Base URL" set on this matches the one belonging to the server, or device wont be able to connect
+* The web service username and password should match the server credentials
+
 ###  Logs 
 * A list which will show a list of reports related to logs.
 
