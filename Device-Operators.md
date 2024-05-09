@@ -3,6 +3,7 @@
 ## List (Data)
 
 This screen displays the lists of operators registered for use of the device
+**The operator identifier has to have a matching operator in the WMS with the exact same operator id**
 
 ![](images/screenshots/tables/operators.png)
 
