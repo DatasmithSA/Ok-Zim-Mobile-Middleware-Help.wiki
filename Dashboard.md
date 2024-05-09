@@ -35,7 +35,7 @@ A list of menu items which offer user specific functions.
 
 ###  Configuration
 * A list of settings files.
-  - [Device Config](Device-Config)
+  - Device Config
 
 ![](images/screenshots/dialogs/device_config.png)
 
