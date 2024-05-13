@@ -17,3 +17,5 @@
   - [Stock Takes Entries](Stock-Takes-Entries)
   - [Stock Takes Valuations](Stock-Takes-Valuations)
   - [Products](Products)
+* Others
+  - [Operator (WMS)](Create-WMS-Operator)
