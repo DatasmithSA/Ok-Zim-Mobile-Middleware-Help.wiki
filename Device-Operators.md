@@ -23,8 +23,8 @@ This screen displays the lists of operators registered for use of the device
 
 ## Create 
 
-**THE OPERATOR IDENTIFIER HAS TO HAVE A MATCHING OPERATOR IN THE WMS WITH THE EXACT SAME OPERATOR ID**
-See [Create WMS Operator](Create-WMS-Operator) page for steps.
+**`The operator identifier has to have a matching operator in the WMS with the exact same operator id
+See [Create WMS Operator](Create-WMS-Operator) page for steps.`**
 
 Click button to display the create dialog.
 
