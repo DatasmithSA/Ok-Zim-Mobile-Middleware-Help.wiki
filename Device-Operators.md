@@ -23,6 +23,9 @@ This screen displays the lists of operators registered for use of the device
 
 ## Create 
 
+**THE OPERATOR IDENTIFIER HAS TO HAVE A MATCHING OPERATOR IN THE WMS WITH THE EXACT SAME OPERATOR ID**
+See [Create WMS Operator](Create-WMS-Operator) page for instructions.
+
 Click button to display the create dialog.
 
 ![](images/buttons/create_button.png)
@@ -32,7 +35,7 @@ This dialog will display the required fields for a device operator.
 ![](images/screenshots/dialogs/operator_create.png)
 
 
-`**THE OPERATOR IDENTIFIER HAS TO HAVE A MATCHING OPERATOR IN THE WMS WITH THE EXACT SAME OPERATOR ID**`
+
 
 **Operator Details**
 * Identifier : login user name
