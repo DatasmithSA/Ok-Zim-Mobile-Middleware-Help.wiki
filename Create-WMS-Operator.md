@@ -32,6 +32,6 @@ Contact Administrator or enter your user credentials to log onto the WMS applica
 
 1. Click OK button
 
-![](images/WMS/operator_created_dialog.png)
+![](images/WMS/operator_created_confirmation_dialog.png)
 
 
