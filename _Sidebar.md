@@ -17,5 +17,6 @@
   - [Stock Takes Entries](Stock-Takes-Entries)
   - [Stock Takes Valuations](Stock-Takes-Valuations)
   - [Products](Products)
+  - [Cancellation Records](Cancellation-Records)
 * Others
   - [Operator (WMS)](Create-WMS-Operator)
